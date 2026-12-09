@@ -1,0 +1,32 @@
+{
+  "name": "instagram-unofficial-sdk",
+  "version": "0.1.0",
+  "description": "Unofficial Instagram API client",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./javascript/index.d.ts",
+      "default": "./javascript/index.js"
+    }
+  },
+  "types": "./javascript/index.d.ts",
+  "files": [
+    "javascript"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "instagram",
+    "instagram-api",
+    "unofficial",
+    "sdk",
+    "maviapi"
+  ],
+  "homepage": "https://maviapi.com/apis/instagram",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maviapi-sdks/instagram-unofficial-sdk.git"
+  },
+  "license": "MIT"
+}
